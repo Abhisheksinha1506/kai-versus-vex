@@ -1,0 +1,7 @@
+2d-fighter
+arcade
+fighting-game
+versus
+browser-game
+html5-canvas
+javascript
