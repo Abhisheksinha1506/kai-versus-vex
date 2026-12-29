@@ -8,8 +8,29 @@ Two original fighters, Kai and Vex, trade kicks, blocks and energy shots in a 2D
 
 **Play it:** https://kai-versus-vex.vercel.app
 
-
 ![kai-versus-vex Architecture](docs/architecture.svg)
+
+<details>
+<summary>Technical Architecture &amp; Audit Flowchart (Mermaid)</summary>
+
+```mermaid
+flowchart TB
+    subgraph Entry["1. Entry & Interface (JavaScript/HTML)"]
+        UI["render.js, sim.js"]
+    end
+    subgraph Core["2. Audited Code Modules"]
+        Logic["paintStage, stage, limb, mkFighter"]
+    end
+    subgraph Data["3. State, Assets & Integrations"]
+        Store["Three.js"]
+        Audit["[AUDIT] No CI/CD workflow (.github/workflows)"]
+    end
+    UI -->|"Invokes / Events"| Logic
+    Logic -->|"Reads / Writes"| Store
+    Logic -.->|"Audit Finding"| Audit
+```
+
+</details>
 
 ## Features
 
