@@ -8,6 +8,9 @@ Two original fighters, Kai and Vex, trade kicks, blocks and energy shots in a 2D
 
 **Play it:** https://kai-versus-vex.vercel.app
 
+
+![kai-versus-vex Architecture](docs/architecture.svg)
+
 ## Features
 
 - Side-view 2D fighter on a single stage with jump physics and crouching.
